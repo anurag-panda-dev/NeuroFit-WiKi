@@ -1,5 +1,7 @@
 # NeuroFit Wiki
 
+> Back to [README](README.md)
+
 Welcome to the NeuroFit technical wiki. This documentation describes the full wearable stack: embedded firmware, biosignal pipeline, BLE transport, web application, safety constraints, and contributor workflows.
 
 NeuroFit is a wearable mind and health tracker that combines:
